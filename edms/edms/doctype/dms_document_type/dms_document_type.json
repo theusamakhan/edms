@@ -1,0 +1,182 @@
+{
+ "actions": [],
+ "autoname": "field:label",
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "label",
+  "enabled",
+  "cb1",
+  "auto_ocr",
+  "filename_generator",
+  "sb_meta",
+  "metadata",
+  "sb_ql",
+  "quick_labels",
+  "sb_ret",
+  "trash_time_period",
+  "trash_time_unit",
+  "cb2",
+  "delete_time_period",
+  "delete_time_unit",
+  "cb3",
+  "stub_pruning_enabled",
+  "stub_expiration_interval"
+ ],
+ "fields": [
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_ocr",
+   "fieldtype": "Check",
+   "label": "Automatic text extraction / OCR"
+  },
+  {
+   "default": "Original",
+   "fieldname": "filename_generator",
+   "fieldtype": "Select",
+   "label": "Stored Filename",
+   "options": "UUID\nOriginal\nUUID + Original"
+  },
+  {
+   "fieldname": "sb_meta",
+   "fieldtype": "Section Break",
+   "label": "Metadata"
+  },
+  {
+   "fieldname": "metadata",
+   "fieldtype": "Table",
+   "label": "Metadata Types",
+   "options": "DMS Document Type Metadata"
+  },
+  {
+   "collapsible": 1,
+   "description": "Predefined labels offered when uploading",
+   "fieldname": "sb_ql",
+   "fieldtype": "Section Break",
+   "label": "Quick Labels"
+  },
+  {
+   "fieldname": "quick_labels",
+   "fieldtype": "Table",
+   "label": "Quick Labels",
+   "options": "DMS Quick Label"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sb_ret",
+   "fieldtype": "Section Break",
+   "label": "Retention"
+  },
+  {
+   "description": "Move documents to trash this long after creation (empty = never)",
+   "fieldname": "trash_time_period",
+   "fieldtype": "Int",
+   "label": "Trash Time Period"
+  },
+  {
+   "fieldname": "trash_time_unit",
+   "fieldtype": "Select",
+   "label": "Trash Time Unit",
+   "options": "\nhours\ndays\nweeks\nmonths\nyears"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "30",
+   "description": "Permanently delete trashed documents after (empty = never)",
+   "fieldname": "delete_time_period",
+   "fieldtype": "Int",
+   "label": "Delete Time Period"
+  },
+  {
+   "default": "days",
+   "fieldname": "delete_time_unit",
+   "fieldtype": "Select",
+   "label": "Delete Time Unit",
+   "options": "\nhours\ndays\nweeks\nmonths\nyears"
+  },
+  {
+   "fieldname": "cb3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "description": "Delete documents that never got a file",
+   "fieldname": "stub_pruning_enabled",
+   "fieldtype": "Check",
+   "label": "Prune document stubs"
+  },
+  {
+   "default": "86400",
+   "fieldname": "stub_expiration_interval",
+   "fieldtype": "Int",
+   "label": "Stub expiration (seconds)"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Document Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS User"
+  }
+ ],
+ "sort_field": "label",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1
+}

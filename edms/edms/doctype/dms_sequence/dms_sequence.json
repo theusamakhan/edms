@@ -1,0 +1,93 @@
+{
+ "actions": [],
+ "autoname": "field:internal_name",
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "label",
+  "internal_name",
+  "cb1",
+  "value",
+  "increment"
+ ],
+ "fields": [
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label",
+   "reqd": 1
+  },
+  {
+   "description": "Use in templates: <code>{{ dms_sequence_next('internal_name') }}</code>",
+   "fieldname": "internal_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Internal Name",
+   "reqd": 1,
+   "set_only_once": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "value",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Value"
+  },
+  {
+   "default": "1",
+   "fieldname": "increment",
+   "fieldtype": "Int",
+   "label": "Increment"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Sequence",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

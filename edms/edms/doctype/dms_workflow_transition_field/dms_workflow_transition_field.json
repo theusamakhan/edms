@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "transition",
+  "field_name",
+  "label",
+  "field_type",
+  "required",
+  "options",
+  "help_text"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "description": "Transition label",
+   "fieldname": "transition",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Transition",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "field_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Field Name",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "default": "Data",
+   "fieldname": "field_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Field Type",
+   "options": "Data\nSmall Text\nInt\nFloat\nDate\nDatetime\nSelect\nCheck"
+  },
+  {
+   "columns": 1,
+   "fieldname": "required",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Required"
+  },
+  {
+   "description": "For Select: one option per line",
+   "fieldname": "options",
+   "fieldtype": "Small Text",
+   "label": "Options"
+  },
+  {
+   "columns": 1,
+   "fieldname": "help_text",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Help Text"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Workflow Transition Field",
+ "owner": "Administrator",
+ "permissions": [],
+ "states": [],
+ "track_changes": 0
+}

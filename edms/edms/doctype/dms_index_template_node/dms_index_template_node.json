@@ -1,0 +1,62 @@
+{
+ "actions": [],
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "level",
+  "expression",
+  "link_documents",
+  "enabled"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "default": "1",
+   "description": "1 = top level. A row's parent is the closest row above it with a lower level.",
+   "fieldname": "level",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Level",
+   "reqd": 1
+  },
+  {
+   "columns": 6,
+   "description": "Jinja template. One value per line creates several nodes. Context: <code>document</code>.",
+   "fieldname": "expression",
+   "fieldtype": "Code",
+   "in_list_view": 1,
+   "label": "Expression",
+   "options": "Jinja",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "description": "Show documents at this level",
+   "fieldname": "link_documents",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Link Documents"
+  },
+  {
+   "columns": 1,
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Index Template Node",
+ "owner": "Administrator",
+ "permissions": [],
+ "states": [],
+ "track_changes": 0
+}

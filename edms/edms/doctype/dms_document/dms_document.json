@@ -1,0 +1,422 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "DOC-.#####",
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_document",
+  "label",
+  "document_type",
+  "language",
+  "cb1",
+  "status",
+  "uuid",
+  "file_name",
+  "description",
+  "sb_meta",
+  "metadata",
+  "sb_org",
+  "cabinets",
+  "cb2",
+  "tags",
+  "sb_file",
+  "latest_file",
+  "file_url",
+  "mimetype",
+  "cb3",
+  "file_size",
+  "page_count",
+  "checksum",
+  "sb_checkout",
+  "checked_out",
+  "checked_out_by",
+  "cb4",
+  "checkout_expiration",
+  "block_new_file",
+  "sb_trash",
+  "trashed_on",
+  "cb5",
+  "trashed_by",
+  "tab_preview",
+  "preview_html",
+  "tab_files",
+  "files_html",
+  "tab_workflows",
+  "workflows_html",
+  "tab_links",
+  "related_html",
+  "tab_content",
+  "ocr_status",
+  "content",
+  "tab_signatures",
+  "signatures_html",
+  "external_id",
+  "is_stub"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_document",
+   "fieldtype": "Tab Break",
+   "label": "Document"
+  },
+  {
+   "bold": 1,
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Label",
+   "reqd": 1
+  },
+  {
+   "fieldname": "document_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Document Type",
+   "options": "DMS Document Type",
+   "reqd": 1
+  },
+  {
+   "default": "eng",
+   "fieldname": "language",
+   "fieldtype": "Data",
+   "label": "Language"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "no_copy": 1,
+   "options": "Active\nTrashed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "uuid",
+   "fieldtype": "Data",
+   "label": "UUID",
+   "no_copy": 1,
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "file_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "label": "Latest File",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_global_search": 1,
+   "label": "Description"
+  },
+  {
+   "fieldname": "sb_meta",
+   "fieldtype": "Section Break",
+   "label": "Metadata"
+  },
+  {
+   "fieldname": "metadata",
+   "fieldtype": "Table",
+   "label": "Metadata",
+   "options": "DMS Document Metadata"
+  },
+  {
+   "fieldname": "sb_org",
+   "fieldtype": "Section Break",
+   "label": "Organization"
+  },
+  {
+   "fieldname": "cabinets",
+   "fieldtype": "Table MultiSelect",
+   "label": "Cabinets",
+   "options": "DMS Document Cabinet"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tags",
+   "fieldtype": "Table MultiSelect",
+   "label": "Tags",
+   "options": "DMS Document Tag"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sb_file",
+   "fieldtype": "Section Break",
+   "label": "Latest File"
+  },
+  {
+   "fieldname": "latest_file",
+   "fieldtype": "Link",
+   "label": "Latest File",
+   "no_copy": 1,
+   "options": "DMS Document File",
+   "read_only": 1
+  },
+  {
+   "fieldname": "file_url",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "File Url",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "mimetype",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "MIME Type",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "file_size",
+   "fieldtype": "Int",
+   "label": "Size (bytes)",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "page_count",
+   "fieldtype": "Int",
+   "label": "Page Count",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "checksum",
+   "fieldtype": "Data",
+   "label": "Checksum (SHA-256)",
+   "no_copy": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "collapsible": 1,
+   "depends_on": "checked_out",
+   "fieldname": "sb_checkout",
+   "fieldtype": "Section Break",
+   "label": "Check-out"
+  },
+  {
+   "fieldname": "checked_out",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Checked Out",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "checked_out_by",
+   "fieldtype": "Link",
+   "label": "Checked Out By",
+   "no_copy": 1,
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "checkout_expiration",
+   "fieldtype": "Datetime",
+   "label": "Checkout Expiration",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "block_new_file",
+   "fieldtype": "Check",
+   "label": "Block New File",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.status=='Trashed'",
+   "fieldname": "sb_trash",
+   "fieldtype": "Section Break",
+   "label": "Trash"
+  },
+  {
+   "fieldname": "trashed_on",
+   "fieldtype": "Datetime",
+   "label": "Trashed On",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "trashed_by",
+   "fieldtype": "Link",
+   "label": "Trashed By",
+   "no_copy": 1,
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tab_preview",
+   "fieldtype": "Tab Break",
+   "label": "Preview"
+  },
+  {
+   "fieldname": "preview_html",
+   "fieldtype": "HTML",
+   "label": "Preview Html"
+  },
+  {
+   "fieldname": "tab_files",
+   "fieldtype": "Tab Break",
+   "label": "Files & Versions"
+  },
+  {
+   "fieldname": "files_html",
+   "fieldtype": "HTML",
+   "label": "Files Html"
+  },
+  {
+   "fieldname": "tab_workflows",
+   "fieldtype": "Tab Break",
+   "label": "Workflows"
+  },
+  {
+   "fieldname": "workflows_html",
+   "fieldtype": "HTML",
+   "label": "Workflows Html"
+  },
+  {
+   "fieldname": "tab_links",
+   "fieldtype": "Tab Break",
+   "label": "Related"
+  },
+  {
+   "fieldname": "related_html",
+   "fieldtype": "HTML",
+   "label": "Related Html"
+  },
+  {
+   "fieldname": "tab_content",
+   "fieldtype": "Tab Break",
+   "label": "Content"
+  },
+  {
+   "fieldname": "ocr_status",
+   "fieldtype": "Select",
+   "label": "Text Extraction Status",
+   "no_copy": 1,
+   "options": "\nPending\nProcessing\nDone\nNo Text\nFailed",
+   "read_only": 1
+  },
+  {
+   "description": "Extracted / OCR text of the latest file. Editable.",
+   "fieldname": "content",
+   "fieldtype": "Long Text",
+   "in_global_search": 1,
+   "label": "Content",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "tab_signatures",
+   "fieldtype": "Tab Break",
+   "label": "Signatures"
+  },
+  {
+   "fieldname": "signatures_html",
+   "fieldtype": "HTML",
+   "label": "Signatures Html"
+  },
+  {
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "External Id",
+   "no_copy": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "is_stub",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Stub",
+   "no_copy": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Document",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "label,document_type,file_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "label",
+ "track_changes": 1,
+ "track_views": 1
+}

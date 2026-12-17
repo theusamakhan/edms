@@ -1,0 +1,214 @@
+{
+ "actions": [],
+ "autoname": "field:label",
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "label",
+  "source_type",
+  "enabled",
+  "cb1",
+  "document_type",
+  "uncompress",
+  "cabinet",
+  "tag",
+  "sb_folder",
+  "folder_path",
+  "file_pattern",
+  "cb2",
+  "include_subdirectories",
+  "delete_after_upload",
+  "sb_email",
+  "email_account",
+  "cb3",
+  "store_email_body",
+  "attachments_only",
+  "sb_status",
+  "last_run",
+  "last_error"
+ ],
+ "fields": [
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "Web Form",
+   "fieldname": "source_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Source Type",
+   "options": "Web Form\nWatch Folder\nEmail",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Document type for documents created by this source",
+   "fieldname": "document_type",
+   "fieldtype": "Link",
+   "label": "Document Type",
+   "options": "DMS Document Type"
+  },
+  {
+   "default": "Never",
+   "description": "Create one document per file inside .zip archives",
+   "fieldname": "uncompress",
+   "fieldtype": "Select",
+   "label": "Uncompress",
+   "options": "Never\nAlways"
+  },
+  {
+   "fieldname": "cabinet",
+   "fieldtype": "Link",
+   "label": "Add to Cabinet",
+   "options": "DMS Cabinet"
+  },
+  {
+   "fieldname": "tag",
+   "fieldtype": "Link",
+   "label": "Attach Tag",
+   "options": "DMS Tag"
+  },
+  {
+   "depends_on": "eval:doc.source_type=='Watch Folder'",
+   "fieldname": "sb_folder",
+   "fieldtype": "Section Break",
+   "label": "Watch Folder"
+  },
+  {
+   "description": "Absolute path on the server, readable by the bench user. Polled every 5 minutes.",
+   "fieldname": "folder_path",
+   "fieldtype": "Data",
+   "label": "Folder Path"
+  },
+  {
+   "default": "*",
+   "description": "Glob pattern, e.g. *.pdf",
+   "fieldname": "file_pattern",
+   "fieldtype": "Data",
+   "label": "File Pattern"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "include_subdirectories",
+   "fieldtype": "Check",
+   "label": "Include Subdirectories"
+  },
+  {
+   "default": "1",
+   "description": "If off, processed files are moved to a <code>processed</code> sub folder",
+   "fieldname": "delete_after_upload",
+   "fieldtype": "Check",
+   "label": "Delete After Upload"
+  },
+  {
+   "depends_on": "eval:doc.source_type=='Email'",
+   "fieldname": "sb_email",
+   "fieldtype": "Section Break",
+   "label": "Email"
+  },
+  {
+   "description": "Incoming e-mails received by this account create documents",
+   "fieldname": "email_account",
+   "fieldtype": "Link",
+   "label": "Email Account",
+   "options": "Email Account"
+  },
+  {
+   "fieldname": "cb3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "description": "Also store the e-mail body as a document",
+   "fieldname": "store_email_body",
+   "fieldtype": "Check",
+   "label": "Store Email Body"
+  },
+  {
+   "default": "0",
+   "fieldname": "attachments_only",
+   "fieldtype": "Check",
+   "label": "Attachments Only"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sb_status",
+   "fieldtype": "Section Break",
+   "label": "Status"
+  },
+  {
+   "fieldname": "last_run",
+   "fieldtype": "Datetime",
+   "label": "Last Run",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_error",
+   "fieldtype": "Small Text",
+   "label": "Last Error",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Source",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

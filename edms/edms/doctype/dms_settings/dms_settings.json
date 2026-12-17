@@ -1,0 +1,163 @@
+{
+ "actions": [],
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sb_brand",
+  "brand_name",
+  "footer_text",
+  "cb_b",
+  "brand_logo",
+  "sb_general",
+  "default_document_type",
+  "recent_documents_count",
+  "cb_g",
+  "default_checkout_hours",
+  "uncompress_archives",
+  "sb_content",
+  "enable_text_extraction",
+  "enable_tesseract_ocr",
+  "cb_c",
+  "ocr_language",
+  "max_content_length"
+ ],
+ "fields": [
+  {
+   "fieldname": "sb_brand",
+   "fieldtype": "Section Break",
+   "label": "Branding (Documents app)"
+  },
+  {
+   "default": "Document Management",
+   "description": "Shown in the top bar of /app/dms",
+   "fieldname": "brand_name",
+   "fieldtype": "Data",
+   "label": "Brand Name"
+  },
+  {
+   "description": "Shown at the bottom of the sidebar",
+   "fieldname": "footer_text",
+   "fieldtype": "Data",
+   "label": "Footer Text"
+  },
+  {
+   "fieldname": "cb_b",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Square or wide logo, shown in the top bar",
+   "fieldname": "brand_logo",
+   "fieldtype": "Attach Image",
+   "label": "Brand Logo"
+  },
+  {
+   "fieldname": "sb_general",
+   "fieldtype": "Section Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "default_document_type",
+   "fieldtype": "Link",
+   "label": "Default Document Type",
+   "options": "DMS Document Type"
+  },
+  {
+   "default": "10",
+   "description": "Rows shown in the dashboard lists",
+   "fieldname": "recent_documents_count",
+   "fieldtype": "Int",
+   "label": "Recent Documents Count"
+  },
+  {
+   "fieldname": "cb_g",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "24",
+   "fieldname": "default_checkout_hours",
+   "fieldtype": "Int",
+   "label": "Default Checkout Hours"
+  },
+  {
+   "default": "Ask",
+   "description": "What to do with uploaded .zip files: keep, or create one document per contained file",
+   "fieldname": "uncompress_archives",
+   "fieldtype": "Select",
+   "label": "Uncompress Archives",
+   "options": "Never\nAlways\nAsk"
+  },
+  {
+   "fieldname": "sb_content",
+   "fieldtype": "Section Break",
+   "label": "Content extraction / OCR"
+  },
+  {
+   "default": "1",
+   "description": "Extract text layer from PDF, Office, text and e-mail files",
+   "fieldname": "enable_text_extraction",
+   "fieldtype": "Check",
+   "label": "Enable Text Extraction"
+  },
+  {
+   "default": "0",
+   "description": "OCR scanned images/PDFs with Tesseract. Requires <code>tesseract-ocr</code> and <code>poppler-utils</code> on the server and the <code>pytesseract</code> python package.",
+   "fieldname": "enable_tesseract_ocr",
+   "fieldtype": "Check",
+   "label": "Enable Tesseract Ocr"
+  },
+  {
+   "fieldname": "cb_c",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "eng",
+   "description": "Tesseract language code(s), e.g. eng or eng+urd",
+   "fieldname": "ocr_language",
+   "fieldtype": "Data",
+   "label": "Ocr Language"
+  },
+  {
+   "default": "1000000",
+   "description": "Maximum characters of extracted text stored per file",
+   "fieldname": "max_content_length",
+   "fieldtype": "Int",
+   "label": "Max Content Length"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "DMS Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "DMS User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

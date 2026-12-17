@@ -1,0 +1,81 @@
+{
+ "actions": [],
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "inclusion",
+  "foreign_field",
+  "operator",
+  "expression",
+  "negated",
+  "enabled"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "default": "and",
+   "fieldname": "inclusion",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Inclusion",
+   "options": "and\nor"
+  },
+  {
+   "columns": 2,
+   "description": "label, description, document_type, language, uuid, creation, tag, cabinet, metadata.&lt;metadata_type&gt;",
+   "fieldname": "foreign_field",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Foreign Document Field",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "default": "equals",
+   "fieldname": "operator",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Operator",
+   "options": "equals\niequals\ncontains\nicontains\nstartswith\nendswith\nin\ngt\ngte\nlt\nlte\nregex\nisnull",
+   "reqd": 1
+  },
+  {
+   "columns": 3,
+   "description": "Rendered against the current document, e.g. <code>{{ document.metadata.reference_number }}</code>",
+   "fieldname": "expression",
+   "fieldtype": "Code",
+   "in_list_view": 1,
+   "label": "Expression",
+   "options": "Jinja",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "negated",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Negated"
+  },
+  {
+   "columns": 1,
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Smart Link Condition",
+ "owner": "Administrator",
+ "permissions": [],
+ "states": [],
+ "track_changes": 0
+}

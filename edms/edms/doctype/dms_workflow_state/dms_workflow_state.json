@@ -1,0 +1,65 @@
+{
+ "actions": [],
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "state_name",
+  "initial",
+  "completion",
+  "color",
+  "description"
+ ],
+ "fields": [
+  {
+   "columns": 3,
+   "fieldname": "state_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "State",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "initial",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Initial"
+  },
+  {
+   "columns": 1,
+   "fieldname": "completion",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Completion %"
+  },
+  {
+   "columns": 1,
+   "default": "Gray",
+   "fieldname": "color",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Color",
+   "options": "Gray\nBlue\nGreen\nOrange\nRed\nPurple\nYellow\nCyan\nPink"
+  },
+  {
+   "columns": 4,
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Description"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Workflow State",
+ "owner": "Administrator",
+ "permissions": [],
+ "states": [],
+ "track_changes": 0
+}

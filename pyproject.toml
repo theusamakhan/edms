@@ -1,0 +1,31 @@
+[project]
+name = "edms"
+authors = [
+    { name = "DeliveryDevs", email = "erp@deliverydevs.com"}
+]
+description = "Electronic Document Management System for Frappe / ERPNext: document types, metadata, cabinets, tags, versions, check-in/out, OCR, indexes, workflows, smart links."
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # "frappe>=15.0.0,<17.0.0" # Installed and managed by bench.
+    # Optional, for OCR of scanned files: "pytesseract"
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<17.0.0"
+
+[deploy.dependencies.apt]
+packages = ["tesseract-ocr", "poppler-utils"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "tab"

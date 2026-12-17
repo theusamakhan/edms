@@ -1,0 +1,192 @@
+{
+ "actions": [],
+ "autoname": "field:internal_name",
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_main",
+  "label",
+  "internal_name",
+  "cb1",
+  "auto_launch",
+  "enabled",
+  "sb_types",
+  "document_types",
+  "sb_states",
+  "states",
+  "sb_diagram",
+  "diagram_html",
+  "tab_transitions",
+  "transitions",
+  "sb_tf",
+  "transition_fields",
+  "tab_actions",
+  "state_actions",
+  "tab_escalations",
+  "escalations"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_main",
+   "fieldtype": "Tab Break",
+   "label": "Workflow"
+  },
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label",
+   "reqd": 1
+  },
+  {
+   "fieldname": "internal_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Internal Name",
+   "reqd": 1,
+   "set_only_once": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "description": "Launch automatically for new documents of the selected types",
+   "fieldname": "auto_launch",
+   "fieldtype": "Check",
+   "label": "Auto Launch"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "sb_types",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "document_types",
+   "fieldtype": "Table MultiSelect",
+   "label": "Document Types",
+   "options": "DMS Document Type Link"
+  },
+  {
+   "fieldname": "sb_states",
+   "fieldtype": "Section Break",
+   "label": "States"
+  },
+  {
+   "fieldname": "states",
+   "fieldtype": "Table",
+   "label": "States",
+   "options": "DMS Workflow State"
+  },
+  {
+   "fieldname": "sb_diagram",
+   "fieldtype": "Section Break",
+   "label": "Diagram"
+  },
+  {
+   "fieldname": "diagram_html",
+   "fieldtype": "HTML",
+   "label": "Diagram Html"
+  },
+  {
+   "fieldname": "tab_transitions",
+   "fieldtype": "Tab Break",
+   "label": "Transitions"
+  },
+  {
+   "fieldname": "transitions",
+   "fieldtype": "Table",
+   "label": "Transitions",
+   "options": "DMS Workflow Transition"
+  },
+  {
+   "description": "Extra data asked for when a transition is executed",
+   "fieldname": "sb_tf",
+   "fieldtype": "Section Break",
+   "label": "Transition Fields"
+  },
+  {
+   "fieldname": "transition_fields",
+   "fieldtype": "Table",
+   "label": "Transition Fields",
+   "options": "DMS Workflow Transition Field"
+  },
+  {
+   "fieldname": "tab_actions",
+   "fieldtype": "Tab Break",
+   "label": "State Actions"
+  },
+  {
+   "fieldname": "state_actions",
+   "fieldtype": "Table",
+   "label": "State Actions",
+   "options": "DMS Workflow State Action"
+  },
+  {
+   "fieldname": "tab_escalations",
+   "fieldtype": "Tab Break",
+   "label": "Escalations"
+  },
+  {
+   "fieldname": "escalations",
+   "fieldtype": "Table",
+   "label": "Escalations",
+   "options": "DMS Workflow Escalation"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Workflow Template",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS User"
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "label",
+ "track_changes": 1
+}

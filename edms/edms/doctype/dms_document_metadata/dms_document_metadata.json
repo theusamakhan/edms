@@ -1,0 +1,67 @@
+{
+ "actions": [],
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "metadata_type",
+  "metadata_label",
+  "value",
+  "required",
+  "lookup_options"
+ ],
+ "fields": [
+  {
+   "columns": 3,
+   "fieldname": "metadata_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Metadata Type",
+   "options": "DMS Metadata Type",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fetch_from": "metadata_type.label",
+   "fieldname": "metadata_label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label",
+   "read_only": 1
+  },
+  {
+   "columns": 4,
+   "fieldname": "value",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Value"
+  },
+  {
+   "columns": 1,
+   "fieldname": "required",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Required",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lookup_options",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "Lookup Options",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Document Metadata",
+ "owner": "Administrator",
+ "permissions": [],
+ "states": [],
+ "track_changes": 0
+}

@@ -1,0 +1,150 @@
+{
+ "actions": [],
+ "autoname": "field:metadata_name",
+ "creation": "2026-12-16 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "label",
+  "metadata_name",
+  "cb1",
+  "default_value",
+  "help_text",
+  "sb_lookup",
+  "lookup",
+  "sb_val",
+  "validation",
+  "validation_arguments",
+  "cb2",
+  "parser",
+  "parser_arguments"
+ ],
+ "fields": [
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label",
+   "reqd": 1
+  },
+  {
+   "description": "Lower case, letters, numbers and underscores only. Used in templates: <code>document.metadata.&lt;internal_name&gt;</code>",
+   "fieldname": "metadata_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Internal Name",
+   "reqd": 1,
+   "set_only_once": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Jinja allowed, e.g. <code>{{ frappe.utils.today() }}</code>",
+   "fieldname": "default_value",
+   "fieldtype": "Data",
+   "label": "Default"
+  },
+  {
+   "fieldname": "help_text",
+   "fieldtype": "Small Text",
+   "label": "Help Text"
+  },
+  {
+   "fieldname": "sb_lookup",
+   "fieldtype": "Section Break",
+   "label": "Lookup"
+  },
+  {
+   "description": "Optional list of allowed values, one per line (or comma separated). Jinja allowed.",
+   "fieldname": "lookup",
+   "fieldtype": "Small Text",
+   "label": "Lookup"
+  },
+  {
+   "fieldname": "sb_val",
+   "fieldtype": "Section Break",
+   "label": "Validation & Parsing"
+  },
+  {
+   "fieldname": "validation",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Validation",
+   "options": "\nDate\nInteger\nDecimal\nEmail\nRegular Expression"
+  },
+  {
+   "depends_on": "eval:doc.validation=='Regular Expression'",
+   "description": "Regular expression the value must fully match",
+   "fieldname": "validation_arguments",
+   "fieldtype": "Data",
+   "label": "Validation Arguments"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "parser",
+   "fieldtype": "Select",
+   "label": "Parser",
+   "options": "\nDate (ISO)\nUpper Case\nLower Case\nTitle Case\nStrip Whitespace\nRegular Expression Replace"
+  },
+  {
+   "depends_on": "eval:doc.parser=='Regular Expression Replace'",
+   "description": "<code>pattern|||replacement</code>",
+   "fieldname": "parser_arguments",
+   "fieldtype": "Data",
+   "label": "Parser Arguments"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-16 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EDMS",
+ "name": "DMS Metadata Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "DMS User"
+  }
+ ],
+ "search_fields": "label",
+ "show_title_field_in_link": 1,
+ "sort_field": "label",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "label",
+ "track_changes": 1
+}
